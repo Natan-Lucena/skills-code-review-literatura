@@ -1,0 +1,14 @@
+id,skill,P1,P2,P3,P4,P5,P6,P7,P8,P9,P10,aderencia_n,aderencia_pct
+S01,requesting-code-review (+ code-reviewer.md),1,1,1,0,1,0,1,1,0,0,6,60
+S02,comando /code-review,0,0,1,0,1,1,1,1,1,0,6,60
+S03,code-review-and-quality,1,0,1,0,1,0,1,1,0,1,6,60
+S04,code-review-excellence,1,1,1,0,1,0,1,1,1,1,8,80
+S05,agente code-reviewer (comprehensive-review),1,1,1,0,1,0,0,1,0,0,5,50
+S06,comando ai-review,1,1,1,0,1,1,0,1,0,0,6,60
+S07,agente review (ship-mate),1,1,1,0,1,0,0,1,0,0,5,50
+S08,agente code-review-preshipment,1,1,1,0,1,0,1,0,0,0,5,50
+S09,prompts de revisão do PR-Agent,1,1,0,1,1,0,1,1,1,1,8,80
+S10,code-review-skill,1,1,1,0,1,0,1,1,0,1,7,70
+S11,brooks-review (+ pr-review-guide.md),1,1,1,0,1,1,1,1,1,1,9,90
+S12,code-review,1,0,1,0,0,0,1,0,0,0,3,30
+S13,find-bugs,1,1,1,0,1,1,1,0,0,0,6,60

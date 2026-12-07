@@ -1,0 +1,14 @@
+id,repositorio,skill,palavras,fonte,Recurso,Verificação,Interface,Lógica,Temporização,Suporte,Defeitos amplos,Documentação,Representação visual,Estrutura,Segurança,Desempenho,Testes,cobertura_n,cobertura_pct
+S01,obra/superpowers,requesting-code-review (+ code-reviewer.md),1339,comunidade,0,1,1,0,0,1,1,1,0,1,1,1,1,9,69.2
+S02,anthropics/claude-code,comando /code-review,1177,fornecedor,0,0,1,1,0,0,0,0,0,0,1,0,0,3,23.1
+S03,addyosmani/agent-skills,code-review-and-quality,3334,comunidade,0,1,0,1,1,1,1,1,0,1,1,1,1,10,76.9
+S04,wshobson/agents,code-review-excellence,1949,comunidade,1,1,1,1,1,0,0,1,0,1,1,1,1,10,76.9
+S05,wshobson/agents,agente code-reviewer (comprehensive-review),1100,comunidade,1,1,1,1,1,1,1,1,1,1,1,1,1,13,100.0
+S06,wshobson/agents,comando ai-review,1574,comunidade,0,1,1,0,0,1,0,0,0,1,1,1,1,7,53.8
+S07,wshobson/agents,agente review (ship-mate),964,comunidade,0,1,1,1,0,1,1,1,1,1,1,1,1,11,84.6
+S08,wshobson/agents,agente code-review-preshipment,475,comunidade,1,1,1,1,1,1,0,0,0,0,1,1,1,9,69.2
+S09,qodo-ai/pr-agent,prompts de revisão do PR-Agent,2128,fornecedor,0,0,0,1,0,0,1,0,0,0,1,1,1,5,38.5
+S10,awesome-skills/code-review-skill,code-review-skill,1535,comunidade,1,1,1,1,1,0,0,1,0,1,1,1,1,10,76.9
+S11,hyhmrright/brooks-lint,brooks-review (+ pr-review-guide.md),1435,comunidade,0,0,0,0,0,0,0,1,0,1,0,0,1,3,23.1
+S12,getsentry/skills,code-review,372,comunidade,0,1,1,0,0,1,1,0,0,1,1,1,1,8,61.5
+S13,getsentry/skills,find-bugs,430,comunidade,1,1,0,1,1,0,0,0,0,0,1,0,0,5,38.5

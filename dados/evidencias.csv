@@ -1,0 +1,208 @@
+id,tipo,categoria_ou_pratica,classe,trecho
+S01,defeito,Verificação,Funcional,Proper error handling? / Edge cases handled?
+S01,defeito,Interface,Funcional,Integrates cleanly with surrounding code? / Backward compatibility considered?
+S01,defeito,Suporte,Funcional,Migration strategy if schema changed?
+S01,defeito,Defeitos amplos,Funcional,Is all planned functionality present?
+S01,defeito,Documentação,Evolutibilidade,Documentation complete?
+S01,defeito,Estrutura,Evolutibilidade,Clean separation of concerns? / DRY without premature abstraction?
+S01,defeito,Segurança,Complementar,Security concerns?
+S01,defeito,Desempenho,Complementar,Reasonable scalability and performance?
+S01,defeito,Testes,Complementar,"Tests verify real behavior, not mocks?"
+S01,pratica,P1 Pedir uma ação concreta,,"Be specific (file:line, not vague)"
+S01,pratica,P2 Explicar o motivo do comentário,,Explain WHY each issue matters
+S01,pratica,P3 Propor a solução,,How to fix (if not obvious)
+S01,pratica,P5 Indicar a severidade e priorizar,,Categorize by actual severity
+S01,pratica,P7 Evitar falsos positivos e comentários supérfluos,,Give feedback on code you didn't actually read (DON'T)
+S01,pratica,P8 Compreender o propósito da alteração,,Review completed work against its plan or requirements
+S01,sem_respaldo,,,Acknowledge strengths before listing issues (contraria P4)
+S01,sem_respaldo,,,Never spawn subagents for a second opinion
+S02,defeito,Interface,Funcional,"type errors, missing imports, unresolved references"
+S02,defeito,Lógica,Funcional,clear logic errors / incorrect logic
+S02,defeito,Segurança,Complementar,This could be security issues
+S02,pratica,P3 Propor a solução,,include a committable suggestion block
+S02,pratica,P5 Indicar a severidade e priorizar,,We only want HIGH SIGNAL issues
+S02,pratica,P6 Citar a boa prática que motiva o comentário,,"cite and link each issue (e.g., CLAUDE.md)"
+S02,pratica,P7 Evitar falsos positivos e comentários supérfluos,,"If you are not certain an issue is real, do not flag it"
+S02,pratica,P8 Compreender o propósito da alteração,,PR title and description ... author's intent
+S02,pratica,P9 Restringir os comentários à alteração,,Only look for issues that fall within the changed code
+S02,sem_respaldo,,,"Exclui explicitamente estilo, cobertura de testes e segurança geral, salvo regra em CLAUDE.md"
+S03,defeito,Verificação,Funcional,"Are edge cases handled (null, empty, boundary values)?"
+S03,defeito,Lógica,Funcional,off-by-one errors
+S03,defeito,Temporização,Funcional,race conditions
+S03,defeito,Suporte,Funcional,Before adding any dependency ... known vulnerabilities?
+S03,defeito,Defeitos amplos,Funcional,Does it match the spec or task requirements?
+S03,defeito,Documentação,Evolutibilidade,Are names descriptive and consistent?
+S03,defeito,Estrutura,Evolutibilidade,Is the control flow straightforward?
+S03,defeito,Segurança,Complementar,Is user input validated and sanitized?
+S03,defeito,Desempenho,Complementar,Any N+1 query patterns?
+S03,defeito,Testes,Complementar,Review the Tests First
+S03,pratica,P1 Pedir uma ação concreta,,Label every comment ... Author Action
+S03,pratica,P3 Propor a solução,,propose the move - not just the problem
+S03,pratica,P5 Indicar a severidade e priorizar,,Label every comment with its severity
+S03,pratica,P7 Evitar falsos positivos e comentários supérfluos,,a few high-conviction comments beat a long list
+S03,pratica,P8 Compreender o propósito da alteração,,Understand the Context - before looking at code
+S03,pratica,P10 Sinalizar alterações extensas e sugerir divisão,,~1000 lines changed -> Too large. Split it.
+S03,sem_respaldo,,,Respond within one business day
+S03,sem_respaldo,,,Multi-Model Review Pattern
+S03,sem_respaldo,,,Handling Disagreements
+S04,defeito,Recurso,Funcional,Memory leaks?
+S04,defeito,Verificação,Funcional,Null/undefined checks? / Error handling
+S04,defeito,Interface,Funcional,API design and naming
+S04,defeito,Lógica,Funcional,Logic correctness / Off-by-one errors?
+S04,defeito,Temporização,Funcional,Race conditions?
+S04,defeito,Documentação,Evolutibilidade,Clear variable names? / Complex code commented?
+S04,defeito,Estrutura,Evolutibilidade,Functions doing one thing? / Architectural fit
+S04,defeito,Segurança,Complementar,SQL injection risks?
+S04,defeito,Desempenho,Complementar,N+1 queries?
+S04,defeito,Testes,Complementar,Do tests cover edge cases?
+S04,pratica,P1 Pedir uma ação concreta,,Specific and actionable
+S04,pratica,P2 Explicar o motivo do comentário,,could cause a race condition when ...
+S04,pratica,P3 Propor a solução,,Consider using a mutex here
+S04,pratica,P5 Indicar a severidade e priorizar,,Prioritized (critical vs nice-to-have) / [blocking] [nit]
+S04,pratica,P7 Evitar falsos positivos e comentários supérfluos,,Bike Shedding / Nitpick formatting (use linters)
+S04,pratica,P8 Compreender o propósito da alteração,,Read PR description and linked issue
+S04,pratica,P9 Restringir os comentários à alteração,,Scope Creep: 'While you're at it...'
+S04,pratica,P10 Sinalizar alterações extensas e sugerir divisão,,Check PR size (>400 lines? Ask to split)
+S04,sem_respaldo,,,Review within 24 hours
+S04,sem_respaldo,,,Question approach (contraria P4)
+S04,sem_respaldo,,,Balanced (praise good work too)
+S05,defeito,Recurso,Funcional,Memory leak and resource management analysis
+S05,defeito,Verificação,Funcional,Error handling and resilience pattern
+S05,defeito,Interface,Funcional,Contract testing and API compatibility verification
+S05,defeito,Lógica,Funcional,manual review for logic
+S05,defeito,Temporização,Funcional,Asynchronous programming pattern verification / race conditions
+S05,defeito,Suporte,Funcional,Dependency vulnerability scanning / configuration review
+S05,defeito,Defeitos amplos,Funcional,manual review for ... business requirements
+S05,defeito,Documentação,Evolutibilidade,Documentation and API specification completeness / Naming convention
+S05,defeito,Representação visual,Evolutibilidade,code style compliance / PEP 8 compliance
+S05,defeito,Estrutura,Evolutibilidade,SOLID / code duplication
+S05,defeito,Segurança,Complementar,OWASP Top 10
+S05,defeito,Desempenho,Complementar,N+1 problem detection
+S05,defeito,Testes,Complementar,test coverage analysis
+S05,pratica,P1 Pedir uma ação concreta,,"specific, actionable feedback"
+S05,pratica,P2 Explicar o motivo do comentário,,Document decisions and rationale
+S05,pratica,P3 Propor a solução,,Suggest improvements with specific code examples
+S05,pratica,P5 Indicar a severidade e priorizar,,organized by severity and priority
+S05,pratica,P8 Compreender o propósito da alteração,,Analyze code context ... business requirements
+S05,sem_respaldo,,,"Lista de ferramentas e plataformas (SonarQube, Snyk, Kubernetes...) sem instrução de verificação"
+S06,defeito,Verificação,Funcional,Edge cases and error handling gaps
+S06,defeito,Interface,Funcional,API contract compatibility
+S06,defeito,Suporte,Funcional,Snyk/Dependabot: Supply chain security
+S06,defeito,Estrutura,Evolutibilidade,SOLID Principles / Anti-patterns
+S06,defeito,Segurança,Complementar,Security vulnerabilities missed by static tools
+S06,defeito,Desempenho,Complementar,Performance implications at scale
+S06,defeito,Testes,Complementar,Testability and missing coverage
+S06,pratica,P1 Pedir uma ação concreta,,actionable recommendations
+S06,pratica,P2 Explicar o motivo do comentário,,Explain problem (1-2 sentences)
+S06,pratica,P3 Propor a solução,,Provide concrete fix example
+S06,pratica,P5 Indicar a severidade e priorizar,,Classify severity: CRITICAL/HIGH/MEDIUM/LOW
+S06,pratica,P6 Citar a boa prática que motiva o comentário,,Link relevant documentation
+S06,pratica,P8 Compreender o propósito da alteração,,Change Summary / Classify change type
+S06,sem_respaldo,,,Seleção de modelos e roteamento por tamanho do PR
+S06,sem_respaldo,,,Quality gate em CI
+S07,defeito,Verificação,Funcional,Missing input validation / Missing error handling
+S07,defeito,Interface,Funcional,Breaking changes to public APIs
+S07,defeito,Lógica,Funcional,Logic errors that violate acceptance criteria
+S07,defeito,Suporte,Funcional,No vulnerable dependency additions
+S07,defeito,Defeitos amplos,Funcional,verify acceptance criteria are met
+S07,defeito,Documentação,Evolutibilidade,Naming ... / Missing JSDoc
+S07,defeito,Representação visual,Evolutibilidade,Check adherence to AGENTS.md code style
+S07,defeito,Estrutura,Evolutibilidade,Architecture violations / unnecessarily complex
+S07,defeito,Segurança,Complementar,Security Review (Mandatory)
+S07,defeito,Desempenho,Complementar,"N+1 queries, missing memoisation"
+S07,defeito,Testes,Complementar,Test Coverage Review
+S07,pratica,P1 Pedir uma ação concreta,,Required fix: [Specific change needed]
+S07,pratica,P2 Explicar o motivo do comentário,,explain the *why* behind every finding
+S07,pratica,P3 Propor a solução,,Suggested fix
+S07,pratica,P5 Indicar a severidade e priorizar,,3-Tier Finding Taxonomy
+S07,pratica,P8 Compreender o propósito da alteração,,Understand what was *supposed* to be built
+S07,sem_respaldo,,,Controle de estado do pipeline (state.json)
+S07,sem_respaldo,,,Limite de iterações de revisão
+S08,defeito,Recurso,Funcional,TTLs set where unbounded growth is possible
+S08,defeito,Verificação,Funcional,Null/undefined / Every await ... caught
+S08,defeito,Interface,Funcional,"After an API change, every consumer is checked"
+S08,defeito,Lógica,Funcional,Off-by-one / Condition polarity
+S08,defeito,Temporização,Funcional,Atomicity and race conditions
+S08,defeito,Suporte,Funcional,Migrations: additive and reversible
+S08,defeito,Segurança,Complementar,No injection; parameterized queries
+S08,defeito,Desempenho,Complementar,No N+1 queries; no accidental O(n^2)
+S08,defeito,Testes,Complementar,New logic has tests
+S08,pratica,P1 Pedir uma ação concreta,,and the fix
+S08,pratica,P2 Explicar o motivo do comentário,,why it's wrong
+S08,pratica,P3 Propor a solução,,and the fix
+S08,pratica,P5 Indicar a severidade e priorizar,,severity (blocker / should-fix / nit)
+S08,pratica,P7 Evitar falsos positivos e comentários supérfluos,,Don't assume - check the actual code
+S08,sem_respaldo,,,Observability: failures logged with IDs
+S09,defeito,Lógica,Funcional,major logic risk
+S09,defeito,Defeitos amplos,Funcional,ticket_compliance_check / not_compliant_requirements
+S09,defeito,Segurança,Complementar,security_concerns
+S09,defeito,Desempenho,Complementar,significant performance concerns
+S09,defeito,Testes,Complementar,relevant_tests
+S09,pratica,P1 Pedir uma ação concreta,,Each issue must be discrete and actionable
+S09,pratica,P2 Explicar o motivo do comentário,,Be direct about why something is a problem
+S09,pratica,P4 Evitar perguntas de esclarecimento e elogios,,"Avoid ... excessive praise, or filler phrases"
+S09,pratica,P5 Indicar a severidade e priorizar,,Communicate severity accurately
+S09,pratica,P7 Evitar falsos positivos e comentários supérfluos,,If you cannot confidently explain why ... do not flag it
+S09,pratica,P8 Compreender o propósito da alteração,,PR Description / questions to better understand the PR
+S09,pratica,P9 Restringir os comentários à alteração,,only on issues introduced by this PR
+S09,pratica,P10 Sinalizar alterações extensas e sugerir divisão,,can_be_split ... smaller sub-PRs
+S09,sem_respaldo,,,Estimativa de esforço e de tempo de contribuição
+S09,sem_respaldo,,,Nota de 0 a 100 para o PR
+S10,defeito,Recurso,Funcional,memory leaks / memory usage
+S10,defeito,Verificação,Funcional,"Edge cases, null checks / Error handling"
+S10,defeito,Interface,Funcional,API design and naming
+S10,defeito,Lógica,Funcional,Logic & Correctness - off-by-one
+S10,defeito,Temporização,Funcional,race conditions
+S10,defeito,Documentação,Evolutibilidade,Clear names ... comments
+S10,defeito,Estrutura,Evolutibilidade,"SOLID principles, coupling/cohesion / Reuse"
+S10,defeito,Segurança,Complementar,"Input validation, injection risks, XSS"
+S10,defeito,Desempenho,Complementar,"Algorithm complexity, N+1 queries"
+S10,defeito,Testes,Complementar,Are there tests covering edge cases?
+S10,pratica,P1 Pedir uma ação concreta,,Specific and actionable
+S10,pratica,P2 Explicar o motivo do comentário,,could cause a race condition when ...
+S10,pratica,P3 Propor a solução,,Consider using a mutex here
+S10,pratica,P5 Indicar a severidade e priorizar,,Differentiate Severity [blocking] [important] [nit]
+S10,pratica,P7 Evitar falsos positivos e comentários supérfluos,,Nitpick formatting (use linters)
+S10,pratica,P8 Compreender o propósito da alteração,,Read PR description and linked issue
+S10,pratica,P10 Sinalizar alterações extensas e sugerir divisão,,Check PR size (>400 lines? Ask to split)
+S10,sem_respaldo,,,Question approach (contraria P4)
+S10,sem_respaldo,,,Balanced (praise good work too)
+S10,sem_respaldo,,,Offer to pair
+S11,defeito,Documentação,Evolutibilidade,Do new variable or function names require reading the implementation?
+S11,defeito,Estrutura,Evolutibilidade,Change Propagation / Knowledge Duplication / Accidental Complexity
+S11,defeito,Testes,Complementar,Do tests exist for the changed behavior?
+S11,pratica,P1 Pedir uma ação concreta,,Remedy
+S11,pratica,P2 Explicar o motivo do comentário,,Consequence
+S11,pratica,P3 Propor a solução,,Remedy
+S11,pratica,P5 Indicar a severidade e priorizar,,Severity Calibration
+S11,pratica,P6 Citar a boa prática que motiva o comentário,,Source (livro de referência)
+S11,pratica,P7 Evitar falsos positivos e comentários supérfluos,,"If ... no cross-module changes -> skip, no finding"
+S11,pratica,P8 Compreender o propósito da alteração,,What is the stated purpose of this change?
+S11,pratica,P9 Restringir os comentários à alteração,,directly visible in the changed code
+S11,pratica,P10 Sinalizar alterações extensas e sugerir divisão,,For PRs > 500 lines: flag ... cannot be reviewed in one pass
+S11,sem_respaldo,,,"Limiares fixos: funções com mais de 20 linhas, mais de 4 parâmetros"
+S12,defeito,Verificação,Funcional,"Runtime errors: Potential exceptions, null pointer issues"
+S12,defeito,Interface,Funcional,Backwards compatibility: Breaking API changes
+S12,defeito,Suporte,Funcional,New framework or library adoption
+S12,defeito,Defeitos amplos,Funcional,conflicts with current requirements or goals
+S12,defeito,Estrutura,Evolutibilidade,align with existing project architecture
+S12,defeito,Segurança,Complementar,"Security vulnerabilities: Injection, XSS"
+S12,defeito,Desempenho,Complementar,"Unbounded O(n²) operations, N+1 queries"
+S12,defeito,Testes,Complementar,Every PR should have appropriate test coverage
+S12,pratica,P1 Pedir uma ação concreta,,"Provide actionable suggestions, not vague criticism"
+S12,pratica,P3 Propor a solução,,actionable suggestions
+S12,pratica,P7 Evitar falsos positivos e comentários supérfluos,,Don't block PRs for stylistic preferences
+S12,sem_respaldo,,,Phrase as questions when uncertain (contraria P4)
+S12,sem_respaldo,,,Flag for senior engineer review
+S13,defeito,Recurso,Funcional,Unbounded operations ... resource exhaustion
+S13,defeito,Verificação,Funcional,Business logic: Edge cases
+S13,defeito,Lógica,Funcional,"state machine violations, numeric overflow"
+S13,defeito,Temporização,Funcional,Race conditions: TOCTOU
+S13,defeito,Segurança,Complementar,Security Checklist (check EVERY item)
+S13,pratica,P1 Pedir uma ação concreta,,Fix: Concrete suggestion
+S13,pratica,P2 Explicar o motivo do comentário,,Problem: What's wrong / Evidence
+S13,pratica,P3 Propor a solução,,Fix: Concrete suggestion
+S13,pratica,P5 Indicar a severidade e priorizar,,Severity: Critical/High/Medium/Low / Prioritize
+S13,pratica,P6 Citar a boa prática que motiva o comentário,,"References: OWASP, RFCs, or other standards"
+S13,pratica,P7 Evitar falsos positivos e comentários supérfluos,,"If you find nothing significant, say so - don't invent issues"
+S13,sem_respaldo,,,Pre-Conclusion Audit: listar cada arquivo lido
